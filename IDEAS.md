@@ -74,12 +74,14 @@ A related group of ideas (for example the magnetic tile sets) can share one proj
 
 - **Pitch:** Various pop culture popco-style popcorn buckets (originally written as "plinko-style"): stylized forms of pop culture and cult classic movies
 - **Status:** raw
-- **Concepts:** [alien and vampire](ideas/concepts/popcorn-alien-vampire.jpg), [mummy and swamp creature](ideas/concepts/popcorn-mummy-swamp.jpg) (big-head vinyl-collectible style; head as the bucket, or head as a lift-off lid)
+- **Concepts:** character: [alien and mummy, flip-top head](ideas/concepts/popcorn-figurine-fliptop.jpg); scene: [drive-in theater](ideas/concepts/popcorn-drive-in.jpg), [cabin in the woods](ideas/concepts/popcorn-cabin.jpg); iconic object: [VHS tape and CRT TV](ideas/concepts/popcorn-vhs-tv.jpg)
 - **Notes / open questions:**
-  - Which movies and characters? Concepts use generic monster archetypes as placeholders.
-  - Bucket construction: open-top head with handle, or lift-off head lid with shoulder strap.
+  - Full bucket size, roughly 25 cm tall (concepts show a 16 oz soda cup for scale).
+  - Character buckets: only the top of the head opens, as a hinged lid.
+  - Not just characters: also scenes (drive-in, horror cabin) and iconic objects/themes (VHS tape, CRT TV). Which movies and references to do is open; concepts use generic placeholders.
+  - 25 cm is at or past the limit of a typical 256 mm bed, so plan to print in sections (base, body, lid) and join, which also helps with multicolor.
+  - Hinge: print-in-place hinge vs. pin hinge vs. magnetic lift-off lid.
   - Food safety: most printed plastics are porous and hard to clean. Consider a food-safe liner or insert bag, or keep it for wrapped snacks.
-  - Size limits: a full bucket may need to print in sections and join.
   - Licensed characters and franchise trademarks are fine for personal prints, would matter if ever sold. A modular face-plate design would let the bucket body stay generic.
 
 ### Magnetic robot / mech tiles
