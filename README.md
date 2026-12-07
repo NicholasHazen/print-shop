@@ -9,6 +9,7 @@ Every project lives in its own folder, and every design attempt lives in a numbe
 print-shop/
 ├── README.md            # this file
 ├── INDEX.md             # one-line-per-project status board
+├── IDEAS.md             # ideas backlog, not projects yet
 ├── _template/           # copy this to start a new project
 ├── projects/
 │   └── <project-slug>/
@@ -25,6 +26,7 @@ print-shop/
 
 ## Workflow
 
+0. **New idea:** add it to `IDEAS.md`. Promote it to a project when it is ready to design.
 1. **New project:** `cp -r _template projects/<project-slug>` (lowercase, hyphens: `fidget-gear-cube`). Fill in its README and add a line to `INDEX.md`.
 2. **New iteration:** copy the latest `vNN` folder to `vNN+1`, then change it. Old iterations are never edited after they are printed; they are the record.
 3. **After a print:** log the result in that iteration's `NOTES.md` (printer, material, settings, time, outcome, photos).

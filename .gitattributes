@@ -23,3 +23,6 @@
 *.mov  filter=lfs diff=lfs merge=lfs -text
 # Text CAD stays as normal git so diffs work
 *.scad text
+
+# Small concept previews: plain git, not LFS
+ideas/concepts/*.jpg -filter -diff -merge binary
