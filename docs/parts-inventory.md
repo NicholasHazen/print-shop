@@ -37,65 +37,67 @@ Prices below are rough US street prices as of December 2026. Lines marked ✓ we
 
 Links marked ✓ go to a specific product. The rest are searches on that store, so you pick the current best-reviewed or cheapest listing. Tools and storage are left out of this list.
 
-## Phase 1: Supplies, must-have
+## Phase 1: Core supplies
+
+The smallest set that covers the current idea list: magnetic tiles and figurines, print-in-place toys, the marble run, and basic ID Buzz mounts.
 
 | Item | Spec | Qty | ~Price | Where to buy |
 |---|---|---|---|---|
 | **Fasteners** | | | | |
 | Metric screw kit, button head, with nuts and washers | M2 to M5, 304 stainless, labeled case | ~1,300 pcs | $18 ✓ | [Home Depot (MYWISH) ✓](https://homedepot.com/p/MYWISH-1290-Piece-M2-M3-M4-M5-Stainless-Steel-Button-Head-Hex-Socket-Screw-Kit-with-Nuts-Washers-and-Lock-Washers-SF-TZ00005/334334772) · [Amazon](https://www.amazon.com/s?k=M2+M3+M4+M5+stainless+button+head+screw+kit+nuts+washers) |
-| M3 socket head screws | M3 x 6, 8, 10, 12, 16, 20 mm | 100 each | $20 | [Amazon](https://www.amazon.com/s?k=M3+socket+head+cap+screw+stainless+100+pack) · [McMaster](https://www.mcmaster.com/products/socket-head-screws/) |
-| Flat head (countersunk) screw kit | M3, M4 | ~300 pcs | $12 | [Amazon](https://www.amazon.com/s?k=M3+M4+flat+head+countersunk+socket+screw+assortment) · [AliExpress](https://www.aliexpress.us/w/wholesale-m3-m4-countersunk-screw-kit.html) |
-| M2.5 screw kit | Socket head, 4 to 12 mm, with nuts | ~300 pcs | $10 | [Amazon](https://www.amazon.com/s?k=M2.5+socket+head+screw+assortment+kit) · [AliExpress](https://www.aliexpress.us/w/wholesale-m2.5-screw-kit.html) |
 | Self-tapping screws for plastic | M2, M2.5, M3 pan or button head | ~500 pcs | $12 | [Amazon](https://www.amazon.com/s?k=self+tapping+screw+kit+M2+M2.5+M3+plastic) · [AliExpress](https://www.aliexpress.us/w/wholesale-pt-self-tapping-screw-kit-m2-m3.html) |
-| Nyloc nuts | M3, M4, M5 | 100 / 50 / 50 | $8 | [Amazon](https://www.amazon.com/s?k=nylon+lock+nut+assortment+M3+M4+M5+stainless) · [McMaster](https://www.mcmaster.com/products/lock-nuts/) |
 | Square nuts | M3 | 200 | $7 | [Amazon](https://www.amazon.com/s?k=M3+square+nut+200) · [AliExpress](https://www.aliexpress.us/w/wholesale-m3-square-nut.html) |
 | **Heat-set inserts** | | | | |
 | Insert set, standard length | M3 x 5.7 (100), M4 x 8.1 (50), M5 x 9.5 (50) | 200 pcs | $30 ✓ | [Prusa ✓](https://www.prusa3d.com/en/product/threaded-inserts-set-standard-200-pcs/) · [Amazon](https://www.amazon.com/s?k=CNC+Kitchen+heat+set+inserts) · [Amazon](https://www.amazon.com/s?k=ruthex+heat+set+inserts) |
 | Small inserts | M2, M2.5 | 100 each | $12 | [Amazon](https://www.amazon.com/s?k=M2+M2.5+brass+heat+set+inserts) · [AliExpress](https://www.aliexpress.us/w/wholesale-m2-m2.5-heat-set-insert-brass.html) |
-| 1/4"-20 inserts | Phone and camera mounts | 20 | $8 | [Amazon](https://www.amazon.com/s?k=1%2F4-20+heat+set+insert+brass) |
 | **Magnets** | | | | |
-| Disc, N52 | 6 x 2 mm | 150 | $23 ✓ | [Total Element ✓](https://totalelement.com/products/6mm-x-2mm-neodymium-rare-earth-permanent-disc-magnets-n52-150-pack) · [AliExpress](https://www.aliexpress.us/w/wholesale-6x2mm-n52-neodymium-magnet.html) |
-| Disc, N52 | 6 x 3 mm | 100 | $10 | [Amazon](https://www.amazon.com/s?k=6x3mm+N52+neodymium+disc+magnets) · [AliExpress](https://www.aliexpress.us/w/wholesale-6x3mm-n52-neodymium-magnet.html) |
+| Disc, N52 | 6 x 2 mm | 150 | $10 to $23 | [Amazon](https://www.amazon.com/s?k=6x2mm+N52+neodymium+disc+magnets) · [Total Element ✓](https://totalelement.com/products/6mm-x-2mm-neodymium-rare-earth-permanent-disc-magnets-n52-150-pack) · [AliExpress](https://www.aliexpress.us/w/wholesale-6x2mm-n52-neodymium-magnet.html) |
 | Disc, N52 | 8 x 3 mm | 100 | $12 | [Amazon](https://www.amazon.com/s?k=8x3mm+N52+neodymium+disc+magnets) · [AliExpress](https://www.aliexpress.us/w/wholesale-8x3mm-n52-neodymium-magnet.html) |
 | Disc, N52 | 10 x 3 mm | 50 | $12 | [Amazon](https://www.amazon.com/s?k=10x3mm+N52+neodymium+disc+magnets) · [AliExpress](https://www.aliexpress.us/w/wholesale-10x3mm-n52-neodymium-magnet.html) |
-| Disc, N52 | 12 x 3 mm | 30 | $12 | [Amazon](https://www.amazon.com/s?k=12x3mm+N52+neodymium+disc+magnets) · [AliExpress](https://www.aliexpress.us/w/wholesale-12x3mm-n52-neodymium-magnet.html) |
 | Steel target discs | 10 to 15 mm, thin, ferrous | 100 | $8 | [Amazon](https://www.amazon.com/s?k=steel+discs+for+magnets+12mm) · [AliExpress](https://www.aliexpress.us/w/wholesale-iron-disc-12mm-magnet-target.html) |
 | **Bearings and balls** | | | | |
 | 608ZZ bearings | 8 x 22 x 7 mm | 20 | $12 | [Amazon](https://www.amazon.com/s?k=608ZZ+bearing+20+pack) · [AliExpress](https://www.aliexpress.us/w/wholesale-608zz-bearing.html) |
-| Mini bearing assortment | 623, 624, 625, 685, 688 | 50 to 70 pcs | $15 to $58 | [VXB 70 pc set ✓ ($58)](https://vxb.com/products/70-piece-ball-bearings-set-pro-grade-for-3d-printe) · [AliExpress](https://www.aliexpress.us/w/wholesale-mini-bearing-kit-623-625-688.html) |
-| Lazy susan bearings | 3" and 6" | 2 each | $12 | [Amazon](https://www.amazon.com/s?k=lazy+susan+bearing+3+inch) · [Amazon](https://www.amazon.com/s?k=lazy+susan+bearing+6+inch) |
-| Steel balls | 4, 6, 8 mm | 100 each | $10 | [Amazon](https://www.amazon.com/s?k=steel+ball+bearings+loose+6mm) · [AliExpress](https://www.aliexpress.us/w/wholesale-steel-ball-4mm-6mm-8mm.html) |
 | Glass marbles | 16 mm, plus some 14 mm | 100 | $12 | [Amazon](https://www.amazon.com/s?k=16mm+glass+marbles+bulk) · [Amazon](https://www.amazon.com/s?k=14mm+glass+marbles) |
 | **Springs, pins, rod** | | | | |
 | Compression spring assortment | Small, 0.3 to 0.8 mm wire | ~200 pcs | $12 | [Amazon](https://www.amazon.com/s?k=small+compression+spring+assortment+kit) · [AliExpress](https://www.aliexpress.us/w/wholesale-compression-spring-kit-small.html) |
-| Torsion spring assortment | Small | ~100 pcs | $10 | [Amazon](https://www.amazon.com/s?k=small+torsion+spring+assortment) · [AliExpress](https://www.aliexpress.us/w/wholesale-torsion-spring-kit-small.html) |
-| Extension spring assortment | Small | ~100 pcs | $10 | [Amazon](https://www.amazon.com/s?k=small+extension+spring+assortment+kit) · [AliExpress](https://www.aliexpress.us/w/wholesale-extension-spring-kit-small.html) |
 | Steel dowel pin assortment | 2 to 6 mm dia, assorted lengths | ~300 pcs | $15 | [Amazon](https://www.amazon.com/s?k=metric+dowel+pin+assortment+kit+stainless) · [McMaster](https://www.mcmaster.com/products/dowel-pins/) |
-| Steel rod | 3, 5, 8 mm dia x 200 to 300 mm | 2 each | $15 | [Amazon](https://www.amazon.com/s?k=stainless+steel+rod+3mm+5mm+8mm+300mm) · [McMaster](https://www.mcmaster.com/products/rods/) |
 | **Rubber and foam** | | | | |
 | Adhesive rubber bumpers | Clear, 8 to 12 mm | ~200 | $10 | [Amazon](https://www.amazon.com/s?k=clear+adhesive+rubber+bumpers+assortment) · [Amazon](https://www.amazon.com/s?k=3M+Bumpon) |
 | O-ring assortment | Nitrile, metric | ~400 pcs | $12 | [Amazon](https://www.amazon.com/s?k=metric+nitrile+o-ring+assortment+kit) · [AliExpress](https://www.aliexpress.us/w/wholesale-nbr-o-ring-kit-metric.html) |
-| Adhesive felt | Pads and sheets | 1 pack | $8 | [Amazon](https://www.amazon.com/s?k=adhesive+felt+sheets) · [Amazon](https://www.amazon.com/s?k=adhesive+felt+pads+assortment) |
-| Adhesive EVA foam / silicone sheet | 2 to 3 mm | 2 sheets | $12 | [Amazon](https://www.amazon.com/s?k=adhesive+backed+EVA+foam+sheet+2mm) · [Amazon](https://www.amazon.com/s?k=adhesive+silicone+rubber+sheet+2mm) |
 | **Adhesives** | | | | |
 | CA glue, thin and medium, plus activator | — | 1 set | $15 | [Amazon](https://www.amazon.com/s?k=CA+glue+thin+medium+activator+kit) · [Amazon](https://www.amazon.com/s?k=Starbond+CA+glue) |
 | 5-minute epoxy | — | 1 | $10 | [Amazon](https://www.amazon.com/s?k=5+minute+epoxy) · [Home Depot](https://www.homedepot.com/s/5%20minute%20epoxy) |
-| Threadlocker, blue | Medium strength | 1 | $8 | [Amazon](https://www.amazon.com/s?k=Loctite+243+blue+threadlocker) |
 | 3M VHB tape | — | 1 roll | $12 | [Amazon](https://www.amazon.com/s?k=3M+VHB+tape+1+inch) |
-| Zip ties | Small and medium | 1 pack | $8 | [Amazon](https://www.amazon.com/s?k=zip+ties+assortment+small) |
 
-**Must-have subtotal: about $430 to $475**
+**Phase 1 subtotal: about $230 to $245**
 
-M3 is the workhorse size for printed parts. If budget is tight, over-buy M3 and under-buy M5. Pick one heat-set insert brand and design holes for it.
+The screw kit covers M2 to M5 with nuts and washers. Top up M3 by the 100 when it runs low, because M3 is the workhorse size for printed parts. Pick one heat-set insert brand and design holes for it.
 
-**Magnets.** Standardize on these few sizes so tile and figurine pockets share one spec (`docs/magnetic-tile-spec.md` once it exists). Steel target discs let one side of a joint skip the magnet, which halves magnet count and removes polarity mistakes. Generic listings often ship undersized or lower-grade magnets, so measure a sample with calipers before finalizing pocket sizes and keep buying the same listing. These are for home use, so pressing or gluing magnets into open pockets is fine. Sealing them inside the print only matters if a piece goes to a toddler or gets sold (ASTM F963, CPSC 16 CFR 1262).
+**Magnets.** Three sizes (6 x 2, 8 x 3, 10 x 3 mm) plus steel target discs, so tile and figurine pockets share one spec (`docs/magnetic-tile-spec.md` once it exists). Steel discs let one side of a joint skip the magnet. Generic listings often ship undersized or lower-grade magnets, so measure a sample with calipers before finalizing pocket sizes and keep buying the same listing. Pressing or gluing magnets into open pockets is fine for home use. Sealing them inside the print only matters if a piece goes to a toddler or gets sold (ASTM F963, CPSC 16 CFR 1262).
 
-## Phase 1: Supplies, nice-to-have
+## Buy when a project needs it
 
-Buy when a project calls for it, or on a sale.
+Everything cut from Phase 1. Order these when a specific build calls for one.
 
 | Item | Spec | ~Price | Where to buy |
 |---|---|---|---|
+| M3 socket head screws | M3 x 6, 8, 10, 12, 16, 20 mm | $20 | [Amazon](https://www.amazon.com/s?k=M3+socket+head+cap+screw+stainless+100+pack) · [McMaster](https://www.mcmaster.com/products/socket-head-screws/) |
+| Flat head (countersunk) screw kit | M3, M4 | $12 | [Amazon](https://www.amazon.com/s?k=M3+M4+flat+head+countersunk+socket+screw+assortment) · [AliExpress](https://www.aliexpress.us/w/wholesale-m3-m4-countersunk-screw-kit.html) |
+| M2.5 screw kit | Socket head, 4 to 12 mm, with nuts | $10 | [Amazon](https://www.amazon.com/s?k=M2.5+socket+head+screw+assortment+kit) · [AliExpress](https://www.aliexpress.us/w/wholesale-m2.5-screw-kit.html) |
+| Nyloc nuts | M3, M4, M5 | $8 | [Amazon](https://www.amazon.com/s?k=nylon+lock+nut+assortment+M3+M4+M5+stainless) · [McMaster](https://www.mcmaster.com/products/lock-nuts/) |
+| 1/4"-20 inserts | Phone and camera mounts | $8 | [Amazon](https://www.amazon.com/s?k=1%2F4-20+heat+set+insert+brass) |
+| Disc, N52 (6 x 3 mm) | N52 disc | $10 | [Amazon](https://www.amazon.com/s?k=6x3mm+N52+neodymium+disc+magnets) · [AliExpress](https://www.aliexpress.us/w/wholesale-6x3mm-n52-neodymium-magnet.html) |
+| Disc, N52 (12 x 3 mm) | N52 disc | $12 | [Amazon](https://www.amazon.com/s?k=12x3mm+N52+neodymium+disc+magnets) · [AliExpress](https://www.aliexpress.us/w/wholesale-12x3mm-n52-neodymium-magnet.html) |
+| Mini bearing assortment | 623, 624, 625, 685, 688 | $15 to $58 | [VXB 70 pc set ✓ ($58)](https://vxb.com/products/70-piece-ball-bearings-set-pro-grade-for-3d-printe) · [AliExpress](https://www.aliexpress.us/w/wholesale-mini-bearing-kit-623-625-688.html) |
+| Lazy susan bearings | 3" and 6" | $12 | [Amazon](https://www.amazon.com/s?k=lazy+susan+bearing+3+inch) · [Amazon](https://www.amazon.com/s?k=lazy+susan+bearing+6+inch) |
+| Steel balls | 4, 6, 8 mm | $10 | [Amazon](https://www.amazon.com/s?k=steel+ball+bearings+loose+6mm) · [AliExpress](https://www.aliexpress.us/w/wholesale-steel-ball-4mm-6mm-8mm.html) |
+| Torsion spring assortment | Small | $10 | [Amazon](https://www.amazon.com/s?k=small+torsion+spring+assortment) · [AliExpress](https://www.aliexpress.us/w/wholesale-torsion-spring-kit-small.html) |
+| Extension spring assortment | Small | $10 | [Amazon](https://www.amazon.com/s?k=small+extension+spring+assortment+kit) · [AliExpress](https://www.aliexpress.us/w/wholesale-extension-spring-kit-small.html) |
+| Steel rod | 3, 5, 8 mm dia x 200 to 300 mm | $15 | [Amazon](https://www.amazon.com/s?k=stainless+steel+rod+3mm+5mm+8mm+300mm) · [McMaster](https://www.mcmaster.com/products/rods/) |
+| Adhesive felt | Pads and sheets | $8 | [Amazon](https://www.amazon.com/s?k=adhesive+felt+sheets) · [Amazon](https://www.amazon.com/s?k=adhesive+felt+pads+assortment) |
+| Adhesive EVA foam / silicone sheet | 2 to 3 mm | $12 | [Amazon](https://www.amazon.com/s?k=adhesive+backed+EVA+foam+sheet+2mm) · [Amazon](https://www.amazon.com/s?k=adhesive+silicone+rubber+sheet+2mm) |
+| Threadlocker, blue | Medium strength | $8 | [Amazon](https://www.amazon.com/s?k=Loctite+243+blue+threadlocker) |
+| Zip ties | Small and medium | $8 | [Amazon](https://www.amazon.com/s?k=zip+ties+assortment+small) |
 | Shoulder screws | M3, M4 | $15 | [Amazon](https://www.amazon.com/s?k=M3+M4+shoulder+screw) · [McMaster](https://www.mcmaster.com/products/shoulder-screws/) |
 | Elastic cord | 1 to 2 mm | $8 | [Amazon](https://www.amazon.com/s?k=1mm+elastic+cord) · [Amazon](https://www.amazon.com/s?k=2mm+elastic+cord) |
 | Chicago screws / binding posts | Assorted | $12 | [Amazon](https://www.amazon.com/s?k=chicago+screws+assortment) · [AliExpress](https://www.aliexpress.us/w/wholesale-chicago-screw-kit.html) |
@@ -109,18 +111,15 @@ Buy when a project calls for it, or on a sale.
 | Brass rod and tube | Small diameters | $15 | [Amazon](https://www.amazon.com/s?k=brass+tube+assortment+small+diameter) · [Amazon](https://www.amazon.com/s?k=brass+rod+assortment) |
 | Hook-and-loop tape | Adhesive | $10 | [Amazon](https://www.amazon.com/s?k=adhesive+velcro+tape) |
 
-**Nice-to-have subtotal: about $130**
+**If all bought: about $320 to $360**
 
 ## Budget summary
 
 | Tier | ~Cost |
 |---|---|
-| Phase 1: Must-have supplies | $430 to $475 |
-| Phase 1: Nice-to-have supplies | $130 |
-| **Phase 1 total** | **about $560 to $605** |
+| Phase 1: Core supplies | $230 to $245 |
+| As needed | $320 to $360 total, spread over the year |
 | Phase 2: Electronics | $165 |
-
-To start for about $155, buy the screw kit, M3 top-up, insert set, the 6 x 2 and 8 x 3 magnets, 608ZZ bearings, the compression spring assortment, CA glue and epoxy.
 
 ## Phase 2: Electronics
 
