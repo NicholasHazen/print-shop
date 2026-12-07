@@ -1,6 +1,6 @@
 # Maker parts wall: inventory and shopping list
 
-Goal: have the hardware on hand that most 3D-printed projects need, so a build never stalls on a missing $2 part. Scope is the next ~12 months of this repo's work (magnetic tile sets, ID Buzz interior mods, popcorn buckets, fridge marble run, print-in-place / articulated toys). Filament is out of scope. Electronics are a separate list at the bottom.
+Goal: have the hardware on hand that most 3D-printed projects need, so a build never stalls on a missing $2 part. Scope is the next ~12 months of this repo's work (magnetic tile sets, ID Buzz interior mods, popcorn buckets, fridge marble run, print-in-place / articulated toys). Filament is out of scope. Phase 1 is the 3D printing hardware. Electronics are Phase 2, listed at the bottom.
 
 ## How this list was built
 
@@ -29,7 +29,7 @@ Bambu prices look low per bag (about $1 to $3), but the packs are small. Bulk ki
 | AliExpress | Cheapest bulk: magnets, bearings, inserts, springs, O-rings | 1 to 3 week shipping, variable quality |
 | [McMaster-Carr](https://www.mcmaster.com/products/socket-head-cap-screw-kits/) | Exact spec parts, single sizes in 25 to 100 packs, next-day | Higher price per piece, best for refilling one bin |
 | Bolt Depot | US fasteners by the 25/100, cheaper than McMaster for screws | Fasteners only |
-| [K&J Magnetics](https://www.kjmagnetics.com/) | Magnets with verified size and grade | About 2x generic price. Worth it for anything sold or given to kids |
+| [K&J Magnetics](https://www.kjmagnetics.com/) | Magnets with verified size and grade | About 2x generic price. Worth it when pocket fit has to be exact |
 | CNC Kitchen / Ruthex / [Prusa](https://www.prusa3d.com/en/product/threaded-inserts-set-standard-200-pcs/) | Heat-set inserts that actually match published hole specs | More than generic, but holes designed around them work first time |
 | [VXB](https://vxb.com/products/70-piece-ball-bearings-set-pro-grade-for-3d-printe) | Bearing assortments, specific bearing sizes | Kit pricing swings with sales |
 
@@ -80,11 +80,7 @@ Standardize on a small number of sizes so tile and figurine pockets can share on
 
 Steel discs let one side of a joint be a cheap steel target, which halves magnet count and removes polarity mistakes. Generic listings often ship undersized or lower-grade magnets: measure a sample with calipers before you finalize pocket sizes, and keep buying the same SKU.
 
-**Kid safety.** Swallowing two or more neodymium magnets can cause serious intestinal injury. For anything meant for children:
-- Fully encapsulate magnets. Use a print pause and print over them, rather than press-fit or glue into an open pocket. Leave at least ~1 mm of plastic on every side.
-- Assume any small part will be chewed. Pieces that fit through a toilet-paper tube are small parts for under-3s.
-- US toys for under-14s fall under ASTM F963 magnet rules, and loose high-power magnet sets fall under CPSC rules (16 CFR 1262). These matter if anything is ever sold or gifted outside the house. Verify against the current text before selling.
-- Store loose magnets in a closed bin up high, not on an open shelf.
+**Magnet use.** These are for home use with kids past the mouthing stage, so press-fit or glue magnets into open pockets (CA or epoxy). If a piece ever goes to a toddler or gets sold, US toy rules (ASTM F963, CPSC 16 CFR 1262) mean fully encapsulating the magnets, which is done with a print pause.
 
 ### Bearings and balls
 
@@ -148,7 +144,32 @@ Steel discs let one side of a joint be a cheap steel target, which halves magnet
 
 **Nice-to-have subtotal: about $165**
 
-## Electronics (separate list)
+## Budget summary
+
+| Tier | ~Cost |
+|---|---|
+| Phase 1: Must-have | $470 to $520 |
+| Phase 1: Nice-to-have | $165 |
+| Phase 1: Storage (below) | $60 to $120 |
+| **Phase 1 total** | **about $695 to $805** |
+| Phase 2: Electronics | $165 |
+
+To start for about $180, buy the screw kit, M3 top-up, insert set and tip, the 6 x 2 and 8 x 3 magnets, 608ZZ bearings, the spring assortment, CA glue and epoxy. That covers most of the current ideas, and the rest can wait until a project needs it.
+
+## Storage and organization for the wall
+
+Recommendation: a parts cabinet for small loose items, plus a pegboard for kits and tools.
+
+1. **Small-drawer cabinet** (e.g. Akro-Mils 44 or 64 drawer, ~$40 to $60) for anything you grab one at a time: screws by size, nuts, inserts, magnets, small bearings, balls, springs. One drawer per size. Label with size and length (e.g. "M3 x 10 SHCS") on the drawer front.
+2. **Pegboard or Multiboard** above it for tools, glue, tape, rod stock and kits that came in their own cases. IKEA SKÅDIS or Multiboard both work. Multiboard has the advantage of printable mounts, which is on theme for a print shop.
+3. **Keep assortment kits in their cases** until a size runs low. Then decant that size into a drawer and refill from Bolt Depot or McMaster by the 100.
+4. **Reorder rule**: put a small mark at the half-full level of each drawer. When a drawer drops below it, add the item to a reorder list. Workhorse sizes (M3 screws, M3 inserts, 6 and 8 mm magnets) will hit this first.
+5. **Magnets** go in a lidded drawer or box, sorted by size and kept away from the rest of the hardware. They pick up stray screws and pinch fingers when they snap together.
+6. **Calipers live on the wall**. Every new batch of magnets or inserts gets measured once, and the measured size goes on the label.
+
+## Phase 2: Electronics
+
+Buy these once the printed-hardware stock is in place, or when a project needs a motor or lights.
 
 | Item | Spec | Qty | ~Price |
 |---|---|---|---|
@@ -165,26 +186,3 @@ Steel discs let one side of a joint be a cheap steel target, which halves magnet
 | Silicone wire 22 and 26 AWG, JST-PH connectors, heat shrink | — | — | $25 |
 
 **Electronics subtotal: about $165**
-
-## Budget summary
-
-| Tier | ~Cost |
-|---|---|
-| Must-have | $470 to $520 |
-| Nice-to-have | $165 |
-| Electronics | $165 |
-| Storage (below) | $60 to $120 |
-| **Everything** | **about $860 to $970** |
-
-To start for about $180, buy the screw kit, M3 top-up, insert set and tip, the 6 x 2 and 8 x 3 magnets, 608ZZ bearings, the spring assortment, CA glue and epoxy. That covers most of the current ideas, and the rest can wait until a project needs it.
-
-## Storage and organization for the wall
-
-Recommendation: a parts cabinet for small loose items, plus a pegboard for kits and tools.
-
-1. **Small-drawer cabinet** (e.g. Akro-Mils 44 or 64 drawer, ~$40 to $60) for anything you grab one at a time: screws by size, nuts, inserts, magnets, small bearings, balls, springs. One drawer per size. Label with size and length (e.g. "M3 x 10 SHCS") on the drawer front.
-2. **Pegboard or Multiboard** above it for tools, glue, tape, rod stock and kits that came in their own cases. IKEA SKÅDIS or Multiboard both work. Multiboard has the advantage of printable mounts, which is on theme for a print shop.
-3. **Keep assortment kits in their cases** until a size runs low. Then decant that size into a drawer and refill from Bolt Depot or McMaster by the 100.
-4. **Reorder rule**: put a small mark at the half-full level of each drawer. When a drawer drops below it, add the item to a reorder list. Workhorse sizes (M3 screws, M3 inserts, 6 and 8 mm magnets) will hit this first.
-5. **Magnets** go in a lidded drawer or box, sorted by size and kept away from the rest of the hardware. They pick up stray screws and pinch fingers when they snap together.
-6. **Calipers live on the wall**. Every new batch of magnets or inserts gets measured once, and the measured size goes on the label.

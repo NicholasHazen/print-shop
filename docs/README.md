@@ -4,4 +4,4 @@ Put cross-project knowledge here, e.g. `printers.md` (machines and profiles), `f
 
 ## Index
 
-- [parts-inventory.md](parts-inventory.md): hardware to keep on the parts wall, where to buy it, budget, storage plan
+- [parts-inventory.md](parts-inventory.md): hardware to keep on the parts wall, where to buy it, budget, storage plan (electronics as Phase 2)
