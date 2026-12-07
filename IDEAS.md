@@ -11,7 +11,7 @@ Each idea is a `###` heading with:
 - **Status:** `raw` (just captured) → `exploring` (thinking, sketching, researching) → `promoted` (now a project; link it) or `dropped` (say why in one line).
 - **Notes / open questions:** whatever is worth remembering. Short bullets.
 
-Add new ideas at the bottom of the "Open" section. Move promoted and dropped ideas to the "Closed" section so the open list stays short.
+Add new ideas at the bottom of the "Open" section. Ideas marked "research suggestion" came from the market research in `docs/market-research-2026-12.md`. Move promoted and dropped ideas to the "Closed" section so the open list stays short.
 
 ## Promoting an idea
 
@@ -119,6 +119,96 @@ A related group of ideas (for example the magnetic tile sets) can share one proj
 - **Status:** raw
 - **Notes / open questions:**
   - An original vehicle sidesteps the ID Buzz trademark question and reuses the interior idea from the Buzz concepts.
+
+### Hatching egg critters
+
+- **Pitch:** An egg that cracks or petals open when you twist it, revealing a tiny print-in-place kitten or kaiju inside (research suggestion)
+- **Status:** raw
+- **Notes / open questions:**
+  - Why: "egg hatches into a dragon" is one of the most repeated viral formats; the reveal is the toy. See `docs/market-research-2026-12.md`.
+  - Use original characters from the tile sets so it's a series, not a copy of the existing dragon-egg designs.
+  - Mechanism options: twist-to-open petals (iris-style), snap-apart shell halves, or a sliding cradle that lifts the baby out.
+
+### Desktop gacha machine
+
+- **Pitch:** A crank-operated capsule machine that dispenses printed capsules holding mini kittens, kaiju and robots, with one rare "chase" variant per set (research suggestion)
+- **Status:** raw
+- **Notes / open questions:**
+  - Why: blind-box collecting (Labubu effect) is the biggest collectible trend, and the crank-and-pop moment is pure fun. Reusable for chores, advent countdowns or party favors.
+  - Overlaps with the plinko candy dispenser: pick one dispense mechanism to prove first, or build the gacha as the plinko's sibling.
+  - Capsule size sets the figure size; keep capsules large enough to not be a choking hazard for younger kids.
+  - Design our own machine look; don't copy a branded gashapon cabinet.
+
+### Iris-lid treat box
+
+- **Pitch:** A print-in-place box whose lid spirals open like a camera iris when you turn the top ring (research suggestion)
+- **Status:** raw
+- **Notes / open questions:**
+  - Why: the iris box is a top viral print because the motion is hypnotic. Small and quick: a good tolerance test for print-in-place.
+  - Doubles as a proving ground for an iris lid on the popcorn buckets (alternative to the hinged flip-top).
+
+### Character clickers
+
+- **Pitch:** Fidget clickers shaped as our characters: a kaiju head whose jaw chomps with a bistable snap, a kitten paw with clicky beans, a robot with toggle-switch arms (research suggestion)
+- **Status:** raw
+- **Notes / open questions:**
+  - Why: clickers and gears are the dominant fidget mechanics on TikTok, but most are abstract shapes. Putting the mechanic inside a character makes it ours and makes it collectible.
+  - Prototype the snap/click mechanism alone first (bistable spring, ratchet, detent), then skin it.
+  - Keychain-sized versions are cheap to print and easy to give away.
+
+### Crank automatons
+
+- **Pitch:** Small hand-crank desk toys where gears and cams make a character act: a kitten swats a yarn ball, a kaiju stomps a tiny city, a robot waves (research suggestion)
+- **Status:** raw
+- **Notes / open questions:**
+  - Why: gear mechanisms are the top fidget category and desk mechanisms dominate maker picks; an automaton adds a story to the gears.
+  - Multicolor via AMS (body, gears, base) so no painting is needed.
+  - Start with one cam and one follower before attempting multi-motion.
+
+### Kid-drawing cookie cutters and keychains
+
+- **Pitch:** Turn a kid's drawing into a cookie cutter, keychain or fridge magnet (research suggestion)
+- **Status:** raw
+- **Notes / open questions:**
+  - Why: personalization is the strongest value per gram, and custom cookie cutters spike 3-5x in October and December. A kid seeing their own drawing become a real object is the joy.
+  - Pipeline: photo → trace to SVG (Inkscape trace or similar) → extrude in CAD/Bambu Studio. Write the steps down once so it's repeatable.
+  - Cookie cutters touch food: use PETG, wash well, or treat them as single-season items (printed plastic is porous).
+
+### Family lithophane night light
+
+- **Pitch:** A night light or lantern whose panels show family photos (or the avatar tile characters) when lit from inside (research suggestion)
+- **Status:** raw
+- **Notes / open questions:**
+  - Why: lithophanes are a steady top seller and a classic gift; personal photos make each one unique.
+  - Light source: battery LED tea light keeps it print-only for now; a wired LED fits electronics phase 2.
+  - Print in white PLA, vertical, 0.1-0.12 mm layers for detail.
+
+### Telescoping toys
+
+- **Pitch:** Collapsible print-in-place toys that extend with a flick: a wizard staff, laser sword, grabber claw or a kaiju tail (research suggestion)
+- **Status:** raw
+- **Notes / open questions:**
+  - Why: collapsible swords are a recurring viral print; the snap-out extension is the fun.
+  - Licensing: "lightsaber" and Star Wars styling are trademarked; keep designs generic if ever sold.
+  - Safety: round the tips, and tune the friction so it doesn't fly apart when flicked.
+
+### Tumbler toppers and straw buddies
+
+- **Pitch:** Characters that clip onto tumbler handles or sit on straws: kittens, kaiju and robots for kids' cups and adult tumblers (research suggestion)
+- **Status:** raw
+- **Notes / open questions:**
+  - Why: tumbler accessories are a rising niche, cost cents to print, and reuse the tile-set characters.
+  - Licensing: say "tumbler", not "Stanley", if ever listed.
+  - Needs measurements for the common handle and straw diameters; TPU for a grippy fit.
+
+### Fort building connectors
+
+- **Pitch:** Multi-angle connectors that turn pool noodles, dowels or cardboard tubes into kid-sized forts, tunnels and play structures (research suggestion)
+- **Status:** raw
+- **Notes / open questions:**
+  - Why: a modular pool-noodle construction kit was a November 2026 standout; big-scale building with cheap materials is huge play value per gram.
+  - Design our own connector system (angles, sizes) rather than copying the existing kit.
+  - PETG for strength; test pull-out force so structures don't collapse on kids.
 
 ---
 
