@@ -1,0 +1,22 @@
+# Generated machine code: regenerate from the slicer project
+*.gcode
+*.bgcode
+*.gco
+*.g
+# CAD/editor backups and lock files
+*.FCBak
+*.FCStd1
+*.blend1
+*.blend2
+*.bak
+*.tmp
+~$*
+.~lock.*
+*.lck
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+# Editors
+.vscode/
+.idea/
