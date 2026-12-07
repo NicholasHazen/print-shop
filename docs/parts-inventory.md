@@ -116,7 +116,7 @@ Steel discs let one side of a joint be a cheap steel target, which halves magnet
 | Item | Notes | ~Price |
 |---|---|---|
 | CA glue, thin and medium, plus activator | Fastest fix for PLA/PETG joints | $15 |
-| 5-minute epoxy | Gap filling, magnets in non-kid parts, metal to plastic | $10 |
+| 5-minute epoxy | Gap filling, gluing magnets in, metal to plastic | $10 |
 | Threadlocker, medium (blue) | Screws into metal that vibrate (vehicle mods) | $8 |
 | VHB double-sided tape, 3M | Mounting to car trim and fridges without screws | $12 |
 | Zip ties, small and medium | — | $8 |
