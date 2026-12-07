@@ -29,9 +29,10 @@ A related group of ideas (for example the magnetic tile sets) can share one proj
 
 - **Pitch:** Magnetic tiles with different kitten bits to mix and match a custom kitten
 - **Status:** raw
-- **Concepts:** [1](ideas/concepts/kitten-tiles-1.jpg), [2](ideas/concepts/kitten-tiles-2.jpg) (the image model drew 3D figurines rather than flat tiles; useful for the look, not the form factor)
+- **Concepts:** [figurine](ideas/concepts/kitten-figurine.jpg), [fridge magnet](ideas/concepts/kitten-magnet.jpg)
 - **Notes / open questions:**
   - Part of the magnetic tile series: see "Shared tile spec" below.
+  - Form factor undecided: 3D figurines with magnetic joints, flat fridge-magnet tiles, or both.
   - Which bits: heads, ears, bodies, tails, paws, faces? How many of each to start?
   - Kid-friendly sizing: parts large enough not to be a swallowing risk, magnets fully enclosed.
 
@@ -39,9 +40,10 @@ A related group of ideas (for example the magnetic tile sets) can share one proj
 
 - **Pitch:** Magnetic tiles with different kaiju bits to mix and match a custom kaiju
 - **Status:** raw
-- **Concepts:** [1](ideas/concepts/kaiju-tiles-1.jpg), [2](ideas/concepts/kaiju-tiles-2.jpg) (fridge-magnet form, closest to the tile idea)
+- **Concepts:** [figurine](ideas/concepts/kaiju-figurine.jpg), [fridge magnet](ideas/concepts/kaiju-magnet.jpg)
 - **Notes / open questions:**
   - Part of the magnetic tile series: see "Shared tile spec" below.
+  - Form factor undecided: 3D figurines with magnetic joints, flat fridge-magnet tiles, or both.
   - Keep bits original (spikes, tails, claws, heads) rather than recognizable film monsters, to avoid trademark issues if ever sold.
   - Could the kaiju and kitten sets connect to each other? (kitten-kaiju hybrids)
 
@@ -49,9 +51,10 @@ A related group of ideas (for example the magnetic tile sets) can share one proj
 
 - **Pitch:** Magnetic tiles with custom avatars that can have customizable bits and bobs
 - **Status:** raw
-- **Concepts:** [1](ideas/concepts/avatar-tiles-1.jpg), [2](ideas/concepts/avatar-tiles-2.jpg) (3D figurines with swappable hair, hats, glasses, tops)
+- **Concepts:** [figurine](ideas/concepts/avatar-figurine.jpg), [fridge magnet](ideas/concepts/avatar-magnet.jpg)
 - **Notes / open questions:**
   - Part of the magnetic tile series: see "Shared tile spec" below.
+  - Form factor undecided: 3D figurines with magnetic joints, flat fridge-magnet tiles, or both.
   - Avatar of a real person (family members) or generic characters? Real faces would mean per-person modeling or a parametric face base.
   - Which bits are swappable: hair, hats, glasses, outfits, accessories?
 
@@ -59,19 +62,22 @@ A related group of ideas (for example the magnetic tile sets) can share one proj
 
 - **Pitch:** VW ID Buzz prints
 - **Status:** raw
-- **Concepts:** [1](ideas/concepts/id-buzz-1.jpg), [2](ideas/concepts/id-buzz-2.jpg) (toy with lift-off roof and camper interior, phone stand, keychain)
+- **Concepts:** [front console cupholder insert](ideas/concepts/id-buzz-front-cupholder.jpg), [rear-row accessories](ideas/concepts/id-buzz-rear-accessories.jpg)
 - **Notes / open questions:**
-  - What form: display model, toy with rolling wheels, keychain, ornament, phone stand, storage box?
-  - Scale, and source of reference geometry (own measurements, photos, existing models with a compatible license).
-  - VW and ID Buzz names, logos and distinctive vehicle design are trademarks: fine for personal prints, would matter if ever sold.
+  - Functional prints that improve or modify the vehicle, driven by owner complaints.
+  - Known pain points: the front console's octagonal recess looks like a cupholder but doesn't hold drinks, so they tip over in turns; US second row has no cupholders at all (VW sells a $98 add-on); door bottle pockets are loose. Sources: [InsideEVs](https://insideevs.com/news/759897/vw-idbuzz-no-cupholder-dilemma/), [The Autopian](https://www.theautopian.com/vw-wants-to-charge-98-for-rear-cupholders/).
+  - Candidates: drop-in console cupholder insert with TPU grip fins, headrest-post clip-on cupholder/tray for row 2, door-pocket bottle inserts, seatback bag hooks, phone mount, cargo organizers.
+  - Needs real measurements from the vehicle (recess dimensions, headrest post spacing and diameter). Check r/IDBuzz and MakerWorld for existing designs before starting.
+  - Material: PETG or ASA, not PLA, because a parked car's interior gets hot enough to warp PLA.
 
-### Pop culture plinko popcorn buckets
+### Pop culture popcorn buckets
 
-- **Pitch:** Various pop culture plinko-style popcorn buckets
+- **Pitch:** Various pop culture popco-style popcorn buckets (originally written as "plinko-style"): stylized forms of pop culture and cult classic movies
 - **Status:** raw
-- **Concepts:** [1](ideas/concepts/plinko-popcorn-1.jpg), [2](ideas/concepts/plinko-popcorn-2.jpg) (rocket and haunted-house themes, pegboard behind a clear window, numbered prize cups)
+- **Concepts:** [alien and vampire](ideas/concepts/popcorn-alien-vampire.jpg), [mummy and swamp creature](ideas/concepts/popcorn-mummy-swamp.jpg) (big-head vinyl-collectible style; head as the bucket, or head as a lift-off lid)
 - **Notes / open questions:**
-  - How does the plinko part work: a pegboard face that kernels or tokens drop through, a game on the lid, or a decorative plinko look?
+  - Which movies and characters? Concepts use generic monster archetypes as placeholders.
+  - Bucket construction: open-top head with handle, or lift-off head lid with shoulder strap.
   - Food safety: most printed plastics are porous and hard to clean. Consider a food-safe liner or insert bag, or keep it for wrapped snacks.
   - Size limits: a full bucket may need to print in sections and join.
   - Licensed characters and franchise trademarks are fine for personal prints, would matter if ever sold. A modular face-plate design would let the bucket body stay generic.
