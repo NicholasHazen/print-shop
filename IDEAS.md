@@ -120,6 +120,17 @@ A related group of ideas (for example the magnetic tile sets) can share one proj
 - **Notes / open questions:**
   - An original vehicle sidesteps the ID Buzz trademark question and reuses the interior idea from the Buzz concepts.
 
+### Pull-to-open door handle
+
+- **Pitch:** A door handle you pull on to open
+- **Status:** raw
+- **Concepts:** [character pull handles](ideas/concepts/door-pull-character-handles.jpg), [pull-cord doorknob converter](ideas/concepts/door-pull-knob-converter.jpg)
+- **Notes / open questions:**
+  - Waiting on Nick: which door (cabinet/drawer, closet or room door, ID Buzz, toy door), decorative swap vs. a mechanism where pulling does the opening, and who pulls (kids, adults, pet).
+  - Direction A, character pulls: bolt-on cabinet/closet handles (monster arm reaching out of the door, kaiju tail, cat tail). Two screws at standard centers (96 or 128 mm) so they replace existing hardware. Easy build; strength depends on print orientation (print so layers run along the bar, not across it), and PETG or ASA over PLA for daily use.
+  - Direction B, pull-cord knob converter: two-piece clamp sleeve on a round doorknob with a cord drum; one pull on a fun pull-toy turns the knob, then the same pull swings the door open. Hard parts: grip on smooth brass (TPU liner), enough drum radius for the torque a latch needs, and a return spring so the cord rewinds.
+  - Lever-handle doors would need a different converter (a cord on the lever end is simpler than a drum).
+
 ---
 
 ## Shared tile spec (magnetic tile series)
